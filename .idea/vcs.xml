@@ -2,5 +2,6 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/arbitrage_etf/etf_minute_strategy/ml_arbitrage_strategy" vcs="Git" />
   </component>
 </project>
